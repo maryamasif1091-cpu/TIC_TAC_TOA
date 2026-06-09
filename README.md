@@ -1,4 +1,4 @@
-# 🎮 Tic Tac Toe Game (Pro Version)
+# 🎮 Tic Tac Toe Game
 
 A modern, responsive Tic Tac Toe game built using HTML, CSS, and JavaScript with a professional dashboard. It includes scoring system, play/pause control, next round feature, and interactive UI for smooth gameplay experience.
 
