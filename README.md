@@ -4,7 +4,7 @@ A modern, responsive Tic Tac Toe game built using HTML, CSS, and JavaScript with
 
 ---
 
-## 🚀 Features
+##  Features
 
 -  Classic 3x3 Tic Tac Toe gameplay  
 -  Live Scoreboard (Player X vs Player O)  
@@ -18,7 +18,7 @@ A modern, responsive Tic Tac Toe game built using HTML, CSS, and JavaScript with
 
 ---
 
-## 🎮 How to Play
+##  How to Play
 
 1. Click Play Game to start  
 2. Player X and O take turns  
